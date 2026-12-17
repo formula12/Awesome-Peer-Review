@@ -186,6 +186,7 @@ This repository collects papers, datasets, benchmarks, and tools for AI-assisted
 - [[Focus-Level Framework]](https://arxiv.org/abs/2502.17086) Mind the Blind Spots: A Focus-Level Evaluation Framework for LLM Reviews - EMNLP 2025
 - [[ReviewCritique]](https://aclanthology.org/2024.emnlp-main.292/) LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing - EMNLP 2024
 - [[SubstanReview]](https://arxiv.org/abs/2311.11967) Automatic Analysis of Substantiation in Scientific Peer Reviews - EMNLP Findings 2023
+- [[PremiseCheck]](https://arxiv.org/abs/2610.21046) PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews - arXiv 2026
 - [[Disagreement]](https://arxiv.org/abs/2310.18685) When Reviewers Lock Horns: Finding Disagreements in Scientific Peer Reviews - EMNLP 2023 short
 - [[HedgePeer]](https://ieeexplore.ieee.org/document/9852963) HedgePeer: A Dataset for Uncertainty Detection in Peer Reviews - IEEE 2022
 - [[STRICTA]](https://aclanthology.org/2025.acl-long.1107/) STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond - ACL 2025
